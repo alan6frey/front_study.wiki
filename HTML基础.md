@@ -68,4 +68,4 @@
 
     <a href="https://freecodecamp.one">传送至 freecodecamp.one</a>
 
-然后你的浏览器会显示一个可以点击的文本，点击该文本就会跳转到https://freecodecamp.one。
+然后你的浏览器会显示一个可以点击的文本"传送至freecodecamp.one"，点击该文本就会跳转到https://freecodecamp.one。
