@@ -17,3 +17,16 @@
     <h1>Hello World</h1>
 
     <h2>CatPhotoApp</h2>
+
+3.p是paragraph的缩写，通常被用来创建一个段落，就和你写作文一样。
+
+你可以像这样创建一个段落：
+
+    <p>I'm a p tag!</p>
+
+
+在h2元素下面新增一个p元素，元素内容是：Hello Paragraph
+
+    <h1>Hello World</h1>
+    <h2>CatPhotoApp</h2>
+    <p>Hello Paragraph</p>
