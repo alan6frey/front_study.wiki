@@ -64,3 +64,8 @@
 
     <img src="https://www.your-image-source.com/your-image.jpg" alt="作者站在沙滩上竖起两个大拇指">
 
+7.可以用a锚点（Anchor，简写 a）来实现网页间的跳转。锚点需要一个href属性指向目的地，它还需要有锚点文本，例如：
+
+    <a href="https://freecodecamp.one">传送至 freecodecamp.one</a>
+
+然后你的浏览器会显示一个可以点击的文本，点击该文本就会跳转到https://freecodecamp.one。
