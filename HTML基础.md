@@ -15,7 +15,6 @@
 在h1元素下面创建一个h2元素，元素内容为：CatPhotoApp
 
     <h1>Hello World</h1>
-
     <h2>CatPhotoApp</h2>
 
 3.p是paragraph的缩写，通常被用来创建一个段落，就和你写作文一样。
