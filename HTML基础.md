@@ -146,3 +146,11 @@ href是锚点的另一个属性：它指定了链接的 URL 地址：
 锚点元素内的文本："link to freecodecamp.one"，会显示为一个可以点击的链接：
 
     <a href=" ... ">link to freecodecamp.one</a>
+
+10.用 # 号来创建固定链接:有时你想为网站添加一个锚点，但如果你还不确定要将它链接到哪儿，这时可以使用固定链接。
+
+在后面的课程中我们会学到：如何轻松通过JavaScript更改链接指向的地址。
+
+href属性的当前值是指向 "http://freecatphotoapp.com"，将href属性的值替换为#，也称为井号，就可以创建固定链接。
+
+例如: href="#"
