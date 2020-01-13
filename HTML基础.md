@@ -69,3 +69,14 @@
     <a href="https://freecodecamp.one">传送至 freecodecamp.one</a>
 
 然后你的浏览器会显示一个可以点击的文本"传送至freecodecamp.one"，点击该文本就会跳转到https://freecodecamp.one。
+
+8.用锚点实现网页内部跳转:锚点同样也可以用来在网页内不同区域的跳转。
+
+设置锚点的href属性值为井号#加上想跳转区域对应的id属性值，这样就可以创建一个内部跳转。id是用来描述网页元素的一个属性，它的值在整个页面中唯一。下面是用来创建内部锚点的例子：
+
+    <a href="#contacts-header">Contacts</a>
+    ...
+    <h2 id="contacts-header">Contacts</h2>
+
+当用户点击了Contacts链接，页面就会跳转到网页的Contacts区域。
+
