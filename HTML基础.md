@@ -64,7 +64,7 @@
 
     <img src="https://www.your-image-source.com/your-image.jpg" alt="作者站在沙滩上竖起两个大拇指">
 
-7.可以用a锚点（Anchor，简写 a）来实现网页间的跳转。锚点需要一个href属性指向目的地，它还需要有锚点文本，例如：
+7.可以用a锚点（Anchor，简写a）来实现网页间的跳转。锚点需要一个href属性指向目的地，它还需要有锚点文本，例如：
 
     <a href="https://freecodecamp.one">传送至 freecodecamp.one</a>
 
@@ -112,3 +112,29 @@
     </main>
   
     <footer id="footer">Copyright Cat Photo App</footer>
+
+9.将锚点嵌套在段落中：你可以在其他文本元素内嵌套链接。
+
+    <p>
+    Here's a <a target="_blank" href="http://freecodecamp.one"> link to freecodecamp.one</a> for you to follow.
+    </p>
+
+让我们来分解这个例子：
+
+通常，文本是被包裹在p段落内：
+
+    <p> Here's a ... for you to follow. </p>
+
+接下来是anchor锚点<a>（需要结束标记 </a>）:
+
+    <a> ... </a>
+
+target是锚点的一个属性，它指定了会以什么方式来打开链接，属性值 "_blank"的意思是链接会在新标签(元素)页打开。
+
+href是锚点的另一个属性：它指定了链接的 URL 地址：
+
+    <a href="http://freecodecamp.one"> ... </a>
+
+锚点元素内的文本："link to freecodecamp.one"，会显示为一个可以点击的链接：
+
+    <a href=" ... ">link to freecodecamp.one</a>
