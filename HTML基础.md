@@ -161,6 +161,8 @@ href属性的当前值是指向 "http://freecatphotoapp.com"，将href属性的�
 
     <a href="#"><img src="http://cdn.freecodecamp.cn/running-cats.jpg" alt="三只萌萌的小猫"></a>
 
+把锚点的href属性设置为#，就可以创建固定链接。
+
 把现存的图片嵌套进锚点中。
 
 当鼠标悬停在图片上时，鼠标的光标如果从箭头指针变成手形指针，那么此时图片就是一个链接了。
