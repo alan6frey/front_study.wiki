@@ -80,3 +80,22 @@
 
 当用户点击了Contacts链接，页面就会跳转到网页的Contacts区域。
 
+另一个例子：通过修改href属性为#footer来更改外部链接为内部链接，同时修改文本cat photos为Jump to Bottom。
+
+移除target="_blank"属性避免点击链接会打开新的元素页。注意target="_blank"的意思是打开新标签页。
+
+然后添加一个<footer>元素，它的id值为footer。
+
+未修改时：
+    
+    <h2>CatPhotoApp</h2>
+
+    <main>
+  
+    <a href="http://freecatphotoapp.com" target="_blank">猫图</a>
+  
+    <img src="http://cdn.freecodecamp.cn/relaxing-cat.jpg" alt="一只仰卧着的萌猫">
+  
+    </main>
+  
+    <footer>Copyright Cat Photo App</footer>
