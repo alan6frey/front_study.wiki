@@ -99,3 +99,16 @@
     </main>
   
     <footer>Copyright Cat Photo App</footer>
+
+修改后：
+
+    <h2>CatPhotoApp</h2>
+    <main>
+  
+    <a href="#footer">Jump to Bottom</a>
+  
+    <img src="http://cdn.freecodecamp.cn/relaxing-cat.jpg" alt="一只仰卧着的萌猫">
+  
+    </main>
+  
+    <footer id="footer">Copyright Cat Photo App</footer>
